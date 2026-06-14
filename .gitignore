@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения (если будешь создавать)
+venv/
+env/
+.env/
+.venv/
+
+# Настройки IDE (например, VS Code или PyCharm)
+.idea/
+.vscode/
+*.swp
+
+# Файлы операционных систем
+.DS_Store
+Thumbs.db
+
+# Специфичные файлы Airflow (если вдруг он создаст их локально)
+logs/
+airflow.cfg
+airflow.db
+webserver_config.py
